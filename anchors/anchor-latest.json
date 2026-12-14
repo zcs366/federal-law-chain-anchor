@@ -1,16 +1,16 @@
 {
   "format_version": 1,
   "chain": "federal-legislative-history",
-  "tip_event_id": "LH-0612",
-  "tip_hash": "ac4a64367632887e",
-  "tip_date": "2026-12-06",
-  "total_events": 612,
+  "tip_event_id": "LH-0614",
+  "tip_hash": "3f75a717a84a7712",
+  "tip_date": "2026-12-14",
+  "total_events": 614,
   "type_counts": {
     "genesis": 1,
     "enact": 11,
-    "amend": 24,
-    "execution": 576
+    "amend": 25,
+    "execution": 577
   },
-  "prev_anchor_hash": "a895db38176fe858",
-  "generated": "2026-12-07"
+  "prev_anchor_hash": "ac4a64367632887e",
+  "generated": "2026-12-14"
 }
